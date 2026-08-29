@@ -1,0 +1,11 @@
+url,label
+https://google.com,0
+https://amazon.in,0
+https://github.com,0
+https://wikipedia.org,0
+https://apple.com,0
+http://fake-login.xyz,1
+http://paypal-security-update.com,1
+http://verify-bank-account.xyz,1
+http://secure-login-attempt.info,1
+http://account-blocked-verify.net,1
